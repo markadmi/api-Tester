@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="سياسة الخصوصية وشروط استخدام مشروعي.">
+  <title>سياسة الخصوصية وشروط الاستخدام | مشروعي</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101827;
+      --panel: #172235;
+      --line: #293951;
+      --text: #f3f6fb;
+      --muted: #c1ccda;
+      --accent: #43c6d6;
+      --green: #28c6a0;
+      --red: #fb6472;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background: radial-gradient(ellipse at 50% -20%, #1d3850 0, var(--bg) 58%);
+      color: var(--text);
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.9;
+    }
+
+    a { color: inherit; }
+    .wrap { width: min(900px, calc(100% - 36px)); margin: 0 auto; }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 22px 0;
+      border-bottom: 1px solid #293951;
+    }
+
+    .brand { color: var(--text); font-size: 1.2rem; font-weight: 700; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+    nav a { color: #aab8ca; text-decoration: none; }
+    nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+
+    main { padding: 56px 0; }
+    .intro { margin-bottom: 28px; }
+    .eyebrow { color: var(--accent); font-size: .9rem; font-weight: 700; }
+    h1 { margin: 8px 0 0; font-size: clamp(1.8rem, 5vw, 2.7rem); line-height: 1.4; }
+
+    .section {
+      margin-top: 20px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--panel);
+    }
+
+    .privacy { border-color: #207d6b; }
+    .terms { border-color: #357c99; }
+    h2 { margin: 0 0 18px; color: var(--accent); font-size: 1.35rem; }
+    .privacy h2 { color: var(--green); }
+    h3 { margin: 18px 0 8px; font-size: 1.05rem; }
+    p { margin: 10px 0; color: var(--muted); }
+    ul, ol { margin: 10px 0 0; padding-right: 24px; color: var(--muted); }
+    li { padding-right: 3px; margin: 8px 0; }
+
+    .warning {
+      margin-top: 20px;
+      padding: 20px;
+      border: 1px solid #943b50;
+      border-radius: 14px;
+      background: #301f2a;
+    }
+
+    .warning h2 { margin-bottom: 8px; color: var(--red); }
+    .warning p { margin: 0; }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+      color: #aab8ca;
+      font-size: .9rem;
+    }
+
+    footer a { color: var(--accent); text-decoration: none; }
+
+    @media (max-width: 640px) {
+      header, footer { align-items: flex-start; flex-direction: column; }
+      main { padding-top: 38px; }
+      .section { padding: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">مشروعي</a>
+      <nav aria-label="التنقل الرئيسي">
+        <a href="index.html">التنزيل</a>
+        <a href="privacy.html" aria-current="page">سياسة الخصوصية</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <span class="eyebrow">الخصوصية والاستخدام المسؤول</span>
+        <h1 id="page-title">سياسة الخصوصية وشروط الاستخدام</h1>
+      </section>
+
+      <section class="section privacy" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">سياسة الخصوصية</h2>
+        <ul>
+          <li>نحن لا نمتلك أي خادم (سيرفر) خلفي خاص بالتطبيق ولا نجمع أو نخزن أو نبيع أو نشارك أي بيانات شخصية أو تقنية عنك.</li>
+          <li>جميع الروابط، المفاتيح، التوكنات، الترويسات، سجل الطلبات، والطلبات المحفوظة تبقى محليًا على جهازك فقط ولا يتم إرسالها إلينا إطلاقًا.</li>
+          <li>عند تنفيذ أي اختبار API أو Ping أو فحص SSL/DNS/المنافذ، يتصل جهازك مباشرة بالخادم الذي حددته أنت فقط، دون المرور بأي وسيط من طرفنا.</li>
+        </ul>
+      </section>
+
+      <section class="section terms" aria-labelledby="terms-title">
+        <h2 id="terms-title">شروط الاستخدام</h2>
+        <h3>كيفية استخدام التطبيق بشكل صحيح</h3>
+        <ol>
+          <li>مختبر API: اختر نوع الطلب (GET، POST، PUT، PATCH، DELETE)، أدخل رابط الخادم الخاص بك أو المصرح لك باختباره، أضف المعاملات أو الترويسات أو المصادقة أو JSON Body، ثم اضغط إرسال.</li>
+          <li>فحص الشبكة: استخدم أدوات Ping والمنافذ وDNS وSSL واختبار الأداء لقياس استجابة وسلامة خوادمك وشبكاتك.</li>
+          <li>بيانات الشبكة والمحفوظات: راجع حالة الاتصال المحلي وعناوين IP واحفظ طلباتك المتكررة محليًا.</li>
+        </ol>
+
+        <aside class="warning" aria-labelledby="warning-title">
+          <h2 id="warning-title">إخلاء المسؤولية</h2>
+          <p>هذا التطبيق مخصص لأغراض التطوير البرمجي وفحص الخوادم الخاصة بك أو الأنظمة التي تملك تصريحًا صريحًا لاختبارها فقط. أي استخدام آخر للتطبيق (مثل فحص خوادم الغير دون إذن، محاولات الاختراق، إغراق الخوادم بالطلبات، أو أي نشاط مخالف للقانون) يقع على مسؤولية المستخدم وحده، ونحن غير مسؤولين تمامًا عن أي استخدام غير مشروع أو غير مصرح به.</p>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <span>© مشروعي</span>
+      <a href="index.html">العودة إلى صفحة التنزيل</a>
+    </footer>
+  </div>
+</body>
+</html>

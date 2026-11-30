@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="نزّل مشروعي للأجهزة التي تستخدم Windows أو Android أو Linux أو macOS.">
+  <title>التنزيل | مشروعي</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101827;
+      --panel: #172235;
+      --line: #293951;
+      --text: #f3f6fb;
+      --muted: #aab8ca;
+      --accent: #43c6d6;
+      --accent-dark: #143b48;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background: radial-gradient(ellipse at 50% -20%, #1d3850 0, var(--bg) 58%);
+      color: var(--text);
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.8;
+    }
+
+    a { color: inherit; }
+
+    .wrap { width: min(1060px, calc(100% - 36px)); margin: 0 auto; }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand { color: var(--text); font-size: 1.2rem; font-weight: 700; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+
+    main { padding: 72px 0 56px; }
+
+    .intro { max-width: 700px; margin: 0 auto 38px; text-align: center; }
+    .eyebrow { color: var(--accent); font-size: .9rem; font-weight: 700; }
+    h1 { margin: 8px 0 12px; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.3; }
+    .intro p, .card p, .notice { color: var(--muted); }
+    .intro p { margin: 0; font-size: 1.05rem; }
+
+    .downloads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      min-height: 230px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: linear-gradient(145deg, #1a293e, var(--panel));
+    }
+
+    .card-top { display: flex; align-items: center; gap: 14px; }
+    .icon {
+      display: grid;
+      width: 48px;
+      height: 48px;
+      flex: 0 0 auto;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--accent-dark);
+      color: var(--accent);
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    h2 { margin: 0; font-size: 1.25rem; }
+    .version { color: var(--muted); font-size: .85rem; }
+    .card p { margin: 16px 0 20px; }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      align-self: flex-start;
+      min-height: 44px;
+      margin-top: auto;
+      padding: 8px 18px;
+      border: 1px solid var(--accent);
+      border-radius: 10px;
+      background: var(--accent);
+      color: #09202a;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s, transform .2s;
+    }
+
+    .button:hover { background: #75dce5; transform: translateY(-1px); }
+    .notice { margin: 24px 0 0; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; font-size: .9rem; }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    footer a { color: var(--accent); text-decoration: none; }
+
+    @media (max-width: 640px) {
+      header, footer { align-items: flex-start; flex-direction: column; }
+      main { padding-top: 48px; }
+      .downloads { grid-template-columns: 1fr; }
+      .card { min-height: 210px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">مشروعي</a>
+      <nav aria-label="التنقل الرئيسي">
+        <a href="index.html" aria-current="page">التنزيل</a>
+        <a href="privacy.html">سياسة الخصوصية</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <span class="eyebrow">الإصدارات الرسمية</span>
+        <h1 id="page-title">نزّل مشروعي</h1>
+        <p>اختر النسخة المناسبة لجهازك. ستجد روابط التنزيل لكل نظام هنا.</p>
+      </section>
+
+      <section class="downloads" aria-label="نسخ التنزيل">
+        <article class="card">
+          <div class="card-top">
+            <span class="icon" aria-hidden="true">W</span>
+            <div><h2>Windows</h2><span class="version">لأجهزة الكمبيوتر</span></div>
+          </div>
+          <p>نسخة Windows بصيغة التثبيت EXE.</p>
+          <a class="button" href="downloads/project-windows.exe" download>تنزيل لـ Windows</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="icon" aria-hidden="true">A</span>
+            <div><h2>Android</h2><span class="version">للهواتف والأجهزة اللوحية</span></div>
+          </div>
+          <p>ملف التطبيق بصيغة APK لأجهزة Android.</p>
+          <a class="button" href="downloads/project-android.apk" download>تنزيل لـ Android</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="icon" aria-hidden="true">L</span>
+            <div><h2>Linux</h2><span class="version">لأجهزة Linux</span></div>
+          </div>
+          <p>نسخة Linux بصيغة AppImage.</p>
+          <a class="button" href="downloads/project-linux.AppImage" download>تنزيل لـ Linux</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="icon" aria-hidden="true">M</span>
+            <div><h2>macOS</h2><span class="version">لأجهزة Mac</span></div>
+          </div>
+          <p>نسخة macOS بصيغة DMG.</p>
+          <a class="button" href="downloads/project-macos.dmg" download>تنزيل لـ macOS</a>
+        </article>
+      </section>
+
+      <p class="notice">ملاحظة: أضف ملفات الإصدارات داخل مجلد <bdi>downloads</bdi> بالأسماء الموضحة في الروابط، أو غيّر مسارات الروابط إلى ملفات مشروعك قبل نشر الصفحة.</p>
+    </main>
+
+    <footer>
+      <span>© مشروعي</span>
+      <a href="privacy.html">سياسة الخصوصية وشروط الاستخدام</a>
+    </footer>
+  </div>
+</body>
+</html>
